@@ -1,0 +1,9 @@
+pdf_dir = "pdfs"
+qdrant_url = "http://localhost:6334"
+collection_name = "standards"
+ollama_url = "http://localhost:11434"
+ollama_model = "mistral"
+
+# Overrides for chunking
+# chunk_size = 512
+# chunk_overlap = 64

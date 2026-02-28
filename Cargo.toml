@@ -1,0 +1,42 @@
+[package]
+name = "standards-rag"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Async runtime - required for Qdrants client as its Async
+tokio = { version = "1", features = ["full"] }
+
+# CLI argument parsing - gives us `ingest` and `query` subcommands
+clap = { version ="4", features = ["derive"] }
+
+# Ergonomic error handling
+anyhow = "1"
+
+# Config file + serialisation
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+
+# PDF text extraction = pure Rust, no C
+pdf-extract = "0.10"
+
+# walkdir to find pdfs
+walkdir = "2"
+
+# Regex detect section headers
+regex = "1"
+
+# Local embedding model, pulls ONNX model
+fastembed = "5"
+
+# HTTP client for talking to Ollama
+reqwest = { version = "0.13", features = ["json"] }
+
+# UUIDs for Qdrant point IDs
+uuid = { version = "1", features = ["v4"] }
+
+# Qdrant vecotr database client
+qdrant-client = "1"
+
+# progress bar
+indicatif = "0.17"
